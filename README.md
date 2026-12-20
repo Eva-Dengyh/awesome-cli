@@ -162,6 +162,7 @@
 | direnv | [direnv/direnv](https://github.com/direnv/direnv) | 目录级环境变量管理（13k+） |
 | tldr | [tldr-pages/tldr](https://github.com/tldr-pages/tldr) | 简化版 man pages（52k+） |
 | task | [go-task/task](https://github.com/go-task/task) | 简洁任务运行器（11k+） |
+| [ReMynd](https://remyndai.com) | - | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 ## Shell 增强
 
